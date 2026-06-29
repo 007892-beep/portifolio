@@ -1,0 +1,253 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #050508; 
+}
+
+body {
+    font-family: 'Share Tec     h Mono', monospace, sans-serif;
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+
+.wrapper {
+    max-width: 750px;
+    margin: 40px auto;
+}
+
+
+header {
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto 0 auto;
+    border-bottom: 1px solid #222233;
+    padding-bottom: 15px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    display: inline-block
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+
+.nav {
+    display: flex;
+}
+
+.nav {
+    gap: 20px;
+}
+nav a {
+    color: #888899; 
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.2s ease-in-out;
+}
+
+
+nav a:hover {
+    color: #f7d002; 
+    text-shadow: 0 0 8px rgba(247, 208, 2, 0.4);
+}
+
+
+.cyber-card {
+    background-color: #0b0b11; 
+    border: 1px solid #1e1e2f; 
+    border-left: 4px solid #f7d002; 
+    padding: 25px;
+    margin-bottom: 25px;
+    transition: border-color 0.3s ease;
+}
+
+
+h2 {
+    color: #f7d002;
+    font-size: 18px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #a0a0b0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.cyber-list {
+    list-style: none;
+}
+
+.cyber-list li {
+    color: #a0a0b0;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.cyber-list li::before {
+    content: ":: ";
+    color: #f7d002;
+}
+
+
+.cyber-btn-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f7d002;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-bottom: 1px dashed #f7d002;
+    transition: all 0.2s ease;
+}
+
+.cyber-btn-link:hover {
+    color: #ffffff;
+    border-bottom: 1px solid #ffffff;
+}
+
+
+.cyber-form {
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #f7d002;
+    font-size: 13px;
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+}
+
+input {
+    width: 100%;
+    background-color: #050508;
+    border: 1px solid #222233;
+    padding: 12px;
+    color: #ffffff;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #f7d002;
+    box-shadow: 0 0 5px rgba(247, 208, 2, 0.2);
+}
+
+
+.cyber-submit-btn {
+    background-color: transparent;
+    color: #f7d002;
+    border: 1px solid #f7d002;
+    padding: 12px 24px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 14px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+
+.cyber-submit-btn:hover {
+    background-color: #f7d002;
+    color: #050508;
+    font-weight: bold;
+}
+
+
+#mensagemConfirmacao {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #f7d002;
+    background-color: rgba(247, 208, 2, 0.05);
+    color: #f7d002;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+
+.escondido {
+    display: none;
+}
+
+
+footer {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto 40px auto;
+    border-top: 1px solid #222233;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 12px;
+    color: #555566;
+}
+
+
+.galeria-artes {
+    display: flex;
+    flex-wrap: wrap;             
+    justify-content: flex-start;  
+    gap: 12px;                   
+    margin-top: 25px;            
+}
+
+.subtitulo-galeria {
+    width: 100%;                 
+    text-align: left;           
+    color: #f7d002;
+    font-size: 15px;
+    margin-bottom: 15px;         
+}
+
+.galeria-artes img {
+    width: 150px;                
+    height: 150px;               
+    object-fit: cover;           
+    border: 1px solid #1e1e2f;
+    display: block;
+}
